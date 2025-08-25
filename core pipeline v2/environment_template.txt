@@ -19,6 +19,11 @@ DEBUG=false
 # Optional: API timeout settings (in seconds)
 API_TIMEOUT=30
 
+# Public base URL for the API (used by the agent prompt)
+# Example for local: http://localhost:5000
+# Example for ngrok: https://<subdomain>.ngrok-free.app
+PUBLIC_BASE_URL=http://localhost:5000
+
 # Optional: Cache settings
 EMAIL_CACHE_LIMIT=100
 CACHE_EXPIRY_HOURS=24
